@@ -1,5 +1,6 @@
 #include <stdio.h>
-//правка 2
+
+//правка2
 void main()
 {
 	printf("Hello world!\n");
